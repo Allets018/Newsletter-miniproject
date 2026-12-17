@@ -1,0 +1,14 @@
+* {background-color: khaki;}
+form{
+    box-sizing: border-box;
+    width: 700px;
+    height: 400px;
+    border: 10px solid rgb(122, 4, 4);
+    padding: 20px;
+    margin: 0 auto;}
+
+form {content-visibility: visible;justify-content: space-between; font-display: auto;gap: 10px}
+form {justify-content: center;gap: 20px;}
+label {margin-bottom: 6px;display: block;}
+input {background-color: whitesmoke;}
+button {text-align: center;background-color:rgb(32, 231, 231)}
